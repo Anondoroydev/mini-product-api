@@ -1,0 +1,19 @@
+{
+	"info": {
+		"_postman_id": "a8b8d4d6-2d63-4451-82f1-57bae9c6ad89",
+		"name": "Mini Product API",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "50949688",
+		"_collection_link": "https://ajoysarker553-9673872.postman.co/workspace/Ajoy-Sarkar's-Workspace~210b762c-0123-4a84-82c3-0828b380b840/collection/50949688-a8b8d4d6-2d63-4451-82f1-57bae9c6ad89?action=share&source=collection_link&creator=50949688"
+	},
+	"item": [
+		{
+			"name": "Create products",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		}
+	]
+}
