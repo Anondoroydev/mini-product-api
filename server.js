@@ -1,13 +1,12 @@
+import 'dotenv/config';
 import express from "express";
 import productRoutes from "./routes/productRoutes.js";
-import dotenv from "dotenv";
 import { client } from "./prisma/prisma.config.js";
-
- 
-  dotenv.config(); 
+import { logger } from "./middlewares/logger.js";
 
 const app = express();
 app.use(express.json());
+app.use(logger);
 
 app.use("/api/products", productRoutes);
 
